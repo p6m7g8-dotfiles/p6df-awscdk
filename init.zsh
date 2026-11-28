@@ -61,6 +61,8 @@ p6df::modules::awscdk::home::symlinks() {
 p6df::modules::awscdk::external::brews() {
 
   p6df::core::homebrew::cmd::brew tap isen-ng/dotnet-sdk-versions
+
+  p6df::core::homebrew::cmd::brew trust isen-ng/dotnet-sdk-versions
   p6df::core::homebrew::cli::brew::install --cask dotnet-sdk3-1-400
   p6df::core::homebrew::cli::brew::install dotnet
 
